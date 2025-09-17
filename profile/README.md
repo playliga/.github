@@ -5,6 +5,7 @@
     <a href="https://github.com/playliga/prototype/milestones"><img src="https://img.shields.io/badge/view_the-roadmap-blue?style=for-the-badge&logo=rocket&logoColor=white" /></a>
   </p>
   <p>The world's first Esports simulator for Counter-Strike where you can play your matches in-game or simulate them, you choose!</p>
+  <img src="../assets/exhibition.png" width="50%" height="auto" />
 </div>
 
 # Features
